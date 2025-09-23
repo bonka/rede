@@ -1,0 +1,138 @@
+{
+  "personer": [
+    {
+      "navn": "Bjørn",
+      "brutto_aarsinntekt": "1394357",
+      "skatteprosent": "0.36",
+      "egenkapital": "2700000",
+      "studielan_maaned": "1800",
+      "andre_lan_maaned": "0",
+      "fordelingsnokkel_lan": "0.5",
+      "fordelingsnokkel_kostnader": "0.54"
+    },
+    {
+      "navn": "Karen",
+      "brutto_aarsinntekt": "750000",
+      "skatteprosent": "0.3",
+      "egenkapital": "500000",
+      "studielan_maaned": "2000",
+      "andre_lan_maaned": "0",
+      "fordelingsnokkel_lan": "0.5",
+      "fordelingsnokkel_kostnader": "0.46"
+    }
+  ],
+  "boligobjekter": [
+    {
+      "id": 1,
+      "tittel": "Fagerborg",
+      "prisantydning": "10900000",
+      "under_takst_prosent": "-0.05",
+      "over_takst_prosent": "0.1",
+      "gikk_for": "11000000",
+      "eierform": "selveier",
+      "oppussingsbehov": "1000000",
+      "gateadresse": "Storgata 15",
+      "url": "https://privatmegleren.no/eiendom/baerum/67088?pm=600010",
+      "personlig_score": 9,
+      "kommentar": "Hage"
+    },
+    {
+      "id": 2,
+      "tittel": "Rekkehus Vest",
+      "prisantydning": "5200000",
+      "under_takst_prosent": "-0.03",
+      "over_takst_prosent": "0.08",
+      "gikk_for": null,
+      "eierform": "selveier",
+      "oppussingsbehov": "0",
+      "gateadresse": "Vestveien 22",
+      "url": "https://finn.no/234567",
+      "personlig_score": 7,
+      "kommentar": "God planløsning"
+    },
+    {
+      "id": 3,
+      "tittel": "Leilighet Øst",
+      "prisantydning": "3800000",
+      "under_takst_prosent": "-0.04",
+      "over_takst_prosent": "0.07",
+      "gikk_for": null,
+      "eierform": "ikke_selveier",
+      "oppussingsbehov": "0",
+      "gateadresse": "Østgata 8",
+      "url": "https://finn.no/345678",
+      "personlig_score": 6,
+      "kommentar": "Nær kollektivtransport"
+    },
+    {
+      "id": 4,
+      "tittel": "Enebolig Nord",
+      "prisantydning": "6500000",
+      "under_takst_prosent": "-0.06",
+      "over_takst_prosent": "0.12",
+      "gikk_for": null,
+      "eierform": "selveier",
+      "oppussingsbehov": "0",
+      "gateadresse": "Nordveien 45",
+      "url": "https://finn.no/456789",
+      "personlig_score": 9,
+      "kommentar": "Stor hage"
+    },
+    {
+      "id": 5,
+      "tittel": "Leilighet Syd",
+      "prisantydning": "4200000",
+      "under_takst_prosent": "-0.04",
+      "over_takst_prosent": "0.09",
+      "gikk_for": null,
+      "eierform": "ikke_selveier",
+      "oppussingsbehov": "0",
+      "gateadresse": "Sydgata 30",
+      "url": "https://finn.no/567890",
+      "personlig_score": 7,
+      "kommentar": "Nyoppusset"
+    }
+  ],
+  "standarder": {
+    "laanevilkaar": {
+      "laaneperiode_aar": 30,
+      "naavaerende_rentesats": "0.0528",
+      "startdato": "2023-11-22"
+    },
+    "boligmarked": {
+      "dokumentavgift": "0.025",
+      "tinglysningsgebyr": "-585",
+      "meglerhonorar_prosent": "0.025",
+      "meglerhonorar_fastbelop": "-12000"
+    },
+    "navaerende_bolig": {
+      "meglers_verdivurdering": "9300000",
+      "navaerende_huslan": "-4390105",
+      "estimert_egenkapital": "4909895"
+    }
+  },
+  "kostnader": {
+    "faste_maanedlige": {
+      "strom": "1500",
+      "internett_tv": "800",
+      "forsikringer": "1200",
+      "dagligvarer": "10000",
+      "felleskostnader": "4600",
+      "transport": "650",
+      "andre_faste_utgifter": "0"
+    },
+    "variable_aarlige": {
+      "kredittkort_2024": "307000",
+      "restaurant": "50000",
+      "reise_og_ferie": "120000",
+      "underholdning": "20000",
+      "hobby_og_fritid": "20000",
+      "helse_og_velvare": "30000",
+      "klaer_og_tilbehor": "10000",
+      "delikatesser": "20000",
+      "gaver_og_feiringer": "5000",
+      "abonnementer": "3000",
+      "sport_og_trening": "14000"
+    }
+  }
+}
