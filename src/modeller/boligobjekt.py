@@ -11,7 +11,8 @@ from enum import Enum
 class Eierform(str, Enum):
     """Eierform for boligobjekt"""
     SELVEIER = "selveier"
-    IKKE_SELVEIER = "ikke_selveier"
+    BORETTSLAG = "borettslag"
+    EIERSEKSJON = "eierseksjon"
 
 class Boligobjekt(BaseModel):
     """Representerer et boligobjekt med alle relevante detaljer"""
@@ -28,7 +29,7 @@ class Boligobjekt(BaseModel):
     gikk_for: Optional[Decimal] = Field(default=None, description="Faktisk salgspris i NOK")
     
     # Eiendomsdetaljer
-    eierform: Eierform = Field(..., description="Eierform (selveier/ikke selveier)")
+    eierform: Eierform = Field(..., description="Eierform (selveier/borettslag/eierseksjon)")
     oppussingsbehov: Decimal = Field(default=Decimal('0'), description="Estimert oppussingsbehov i NOK", ge=0)
     gateadresse: Optional[str] = Field(default=None, description="Gateadresse")
     

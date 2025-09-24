@@ -19,6 +19,7 @@ class Person(BaseModel):
     # Månedlige faste kostnader
     studielan_maaned: Optional[Decimal] = Field(default=Decimal('0'), description="Månedlig studielån i NOK", ge=0)
     andre_lan_maaned: Optional[Decimal] = Field(default=Decimal('0'), description="Andre månedlige lån i NOK", ge=0)
+    maanedlig_sparing: Optional[Decimal] = Field(default=Decimal('0'), description="Månedlig sparing i NOK", ge=0)
     
     # Fordelingsnøkler (0-1)
     fordelingsnokkel_lan: Decimal = Field(default=Decimal('0.5'), description="Andel av boliglån (0-1)", ge=0, le=1)

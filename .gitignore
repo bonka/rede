@@ -133,6 +133,9 @@ dmypy.json
 
 # Data files
 data/private/
+data/auth/
+data/users/
+data/backups/
 *.xlsx
 *.csv
 !eksempel_*.xlsx

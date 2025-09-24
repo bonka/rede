@@ -16,14 +16,7 @@ console = Console()
 
 def main():
     """Hovedfunksjon for Rede-applikasjonen"""
-    console.print(Panel.fit(
-        "[bold green]Rede - Boligkjøpsanalytisk Tjeneste[/bold green]\n"
-        "Velkommen til den norske løsningen for boligkjøpsanalyse\n\n"
-        "[dim]Basert på Excel-arkanalyse 'Boligjakt 3.1'[/dim]",
-        border_style="green"
-    ))
-    
-    # Sjekk systemkrav
+    # Sjekk systemkrav uten detaljert utskrift
     if not sjekk_systemkrav():
         console.print("[red]Systemkravene er ikke oppfylt. Avslutter.[/red]")
         return

@@ -151,12 +151,12 @@ def beregn_egenkapitalandel(egenkapital: Decimal, boligverdi: Decimal) -> Decima
     
     return (egenkapital / boligverdi * 100).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)
 
-def beregn_dokumentavgift(kjopspris: Decimal, er_selveier: bool = True) -> Decimal:
+def beregn_dokumentavgift(kjopspris: Decimal, eierform: str) -> Decimal:
     """
-    Beregner dokumentavgift (2.5% for selveier, 0% for ikke-selveier)
+    Beregner dokumentavgift - kun 2.5% for selveier, 0% for borettslag og eierseksjon
     """
-    if not er_selveier:
+    if eierform != "selveier":
         return Decimal('0')
     
-    # Dokumentavgift er 2.5% av kjøpesum
+    # Dokumentavgift er 2.5% av kjøpesum kun for selveier
     return (kjopspris * Decimal('0.025')).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)
